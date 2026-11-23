@@ -122,7 +122,11 @@ centralised so that they are not independently copied between documents.
 The shared header in `src/commands.tex` includes labelled GitHub, Medium,
 LinkedIn and ResearchGate links in every CV and cover letter.
 Contact details and profile links have matching-colour vector icons, with
-readable text labels retained. Doctoral research uses the same University
+readable text labels retained. CV headers put location beside the name, with
+email and phone below the professional tagline, followed by LinkedIn, GitHub,
+ResearchGate and Medium. These two lower rows use natural, compact spacing;
+cover letters retain their original contact layout.
+Doctoral research uses the same University
 name-and-logo header as the employment entries.
 
 Before strengthening impact language, review [the content-gap checklist](docs/content-gaps.md).

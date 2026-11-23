@@ -10,15 +10,35 @@
   Scale=1
 ]{IBMPlexSans}
 
+% Separate geographic context from ways to contact or learn about the candidate.
+% The two lower rows use natural spacing and similar intrinsic lengths.
+\newcommand{\CVContactLine}{%
+  \href{mailto:\IdentityEmail}{\EmailIcon\IdentityEmailDisplay}%
+  \enspace\textcolor{RuleColour}{|}\enspace
+  \href{tel:\IdentityPhoneLink}{\PhoneIcon\IdentityPhoneDisplay}%
+}
+\newcommand{\CVProfileLine}{%
+  \href{https://au.\IdentityLinkedIn}{\LinkedInIcon LinkedIn}%
+  \enspace\textcolor{RuleColour}{|}\enspace
+  \href{https://\IdentityGitHub}{\GitHubIcon GitHub}%
+  \enspace\textcolor{RuleColour}{|}\enspace
+  \href{https://\IdentityResearchGate}{\ResearchGateIcon ResearchGate}%
+  \enspace\textcolor{RuleColour}{|}\enspace
+  \href{https://\IdentityMedium}{\MediumIcon Medium}%
+}
+
 \renewcommand{\CVHeader}[3]{%
-  {\fontsize{27}{29}\selectfont\bfseries\color{NameColour}\MakeUppercase{\IdentityName}\par}
+  {\fontsize{27}{29}\selectfont\bfseries\color{NameColour}%
+    \MakeUppercase{\IdentityName}\hfill
+    {\fontsize{9.2}{12}\selectfont\mdseries\color{QuietColour}%
+      \LocationIcon\IdentityLocation}\par}
   \vspace{3pt}
   {\fontsize{12}{15}\selectfont\bfseries\color{SectionColour}#1\par}
   \vspace{1pt}
   {\fontsize{9.3}{12}\selectfont\color{QuietColour}#2\par}
   \vspace{6pt}
-  {\fontsize{9.2}{12}\selectfont\ContactLine\par}
-  {\fontsize{9.2}{12}\selectfont\LinkLine\par}
+  {\fontsize{9.2}{12}\selectfont\CVContactLine\par}
+  {\fontsize{9.2}{12}\selectfont\CVProfileLine\par}
   \vspace{9pt}
   {\fontsize{10}{13.5}\selectfont\RaggedRight #3\par}
   \vspace{3pt}
